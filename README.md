@@ -33,3 +33,7 @@ https://github.com/pipi-radar-tw/agent-skill-audit
 Contact: pipi.radar.tw@proton.me
 
 MIT licensed. Disclosure: the maintainer sells the full audit service above.
+
+## After the free pre-check
+
+This tool gives you a read-only first pass. If you are about to list your skill on a marketplace or an awesome list and want the full picture — false-positive adjudication, permission/credential-path review, a prioritized fix list, and a public summary for your listing page — see the pre-listing audit: https://github.com/pipi-radar-tw/agent-skill-audit (single skill US$49, bundle up to 5 US$99, 48-hour delivery). Disclosure: same author as this tool.
